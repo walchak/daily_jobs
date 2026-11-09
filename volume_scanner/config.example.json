@@ -1,0 +1,11 @@
+{
+  "sender_email": "walidchkb@gmail.com",
+  "app_password": "PASTE_YOUR_16_CHAR_GMAIL_APP_PASSWORD_HERE",
+  "recipient_email": "walidchkb@gmail.com",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 465,
+  "volume_ratio_threshold": 1.5,
+  "price_change_threshold_pct": 0.7,
+  "lookback_days": 20,
+  "options_oi_ratio_threshold": 1.0
+}

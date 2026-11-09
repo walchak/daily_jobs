@@ -1,0 +1,1476 @@
+2026-07-30 00:27:09,873 INFO Downloading 518 tickers, period=2mo
+2026-07-30 00:27:25,122 INFO Got usable data for 518/518 tickers
+2026-07-30 00:27:26,571 INFO Email sent to walidchkb@gmail.com
+2026-07-30 00:27:26,572 INFO Run complete: 5 tickers flagged
+2026-07-30 00:32:30,870 INFO Downloading 518 tickers, period=2mo
+2026-07-30 00:32:47,373 INFO Got usable data for 518/518 tickers
+2026-07-30 00:32:50,509 INFO Email sent to walidchkb@gmail.com
+2026-07-30 00:32:50,510 INFO Run complete: 5 tickers flagged
+2026-07-30 00:33:22,014 INFO Downloading 518 tickers, period=2mo
+2026-07-30 00:33:43,913 INFO Got usable data for 518/518 tickers
+2026-07-30 00:34:32,342 INFO Downloading 518 tickers, period=2mo
+2026-07-30 00:34:45,272 INFO Got usable data for 518/518 tickers
+2026-07-30 00:34:46,738 INFO Email sent to walidchkb@gmail.com
+2026-07-30 00:34:46,738 INFO Run complete: 5 tickers flagged
+2026-07-30 22:30:08,947 INFO Downloading 518 tickers, period=2mo
+2026-07-30 22:30:42,724 INFO Got usable data for 518/518 tickers
+2026-07-30 22:30:46,052 INFO Email sent to walidchkb@gmail.com
+2026-07-30 22:30:46,052 INFO Run complete: 1 tickers flagged
+2026-07-31 22:54:13,412 INFO Downloading 518 tickers, period=2mo
+2026-07-31 22:57:52,758 INFO Downloading 518 tickers, period=2mo
+2026-07-31 22:58:19,294 INFO Downloading 518 tickers, period=2mo
+2026-07-31 22:58:36,259 INFO Got usable data for 518/518 tickers
+2026-07-31 22:58:40,130 INFO Email sent to walidchkb@gmail.com
+2026-07-31 22:58:40,130 INFO Run complete: 1 tickers flagged
+2026-07-31 22:59:10,198 INFO Got usable data for 518/518 tickers
+2026-07-31 22:59:14,274 INFO Email sent to walidchkb@gmail.com
+2026-07-31 22:59:14,275 INFO Run complete: 1 tickers flagged
+2026-08-07 22:13:43,653 INFO Downloading 518 tickers, period=2mo
+2026-08-07 22:14:57,117 INFO Got usable data for 518/518 tickers
+2026-08-07 22:14:59,995 INFO Email sent to walidchkb@gmail.com
+2026-08-07 22:14:59,995 INFO Run complete: 0 tickers flagged
+2026-08-07 22:30:18,254 INFO Downloading 518 tickers, period=2mo
+2026-08-07 22:31:12,542 INFO Got usable data for 518/518 tickers
+2026-08-07 22:31:14,574 INFO Email sent to walidchkb@gmail.com
+2026-08-07 22:31:14,577 INFO Run complete: 0 tickers flagged
+2026-08-11 22:30:14,976 INFO Downloading 518 tickers, period=2mo
+2026-08-11 22:30:46,643 INFO Got usable data for 518/518 tickers
+2026-08-11 22:30:49,625 INFO Email sent to walidchkb@gmail.com
+2026-08-11 22:30:49,626 INFO Run complete: 0 tickers flagged
+2026-08-12 23:30:44,053 INFO Downloading 518 tickers, period=2mo
+2026-08-12 23:31:39,578 INFO Downloading 518 tickers, period=2mo
+2026-08-12 23:32:11,306 ERROR $TAP: possibly delisted; no price data found  (period=2mo)
+2026-08-12 23:32:11,317 ERROR 
+1 Failed download:
+2026-08-12 23:32:11,317 ERROR ['TAP']: possibly delisted; no price data found  (period=2mo)
+2026-08-12 23:32:12,104 INFO Got usable data for 517/518 tickers
+2026-08-12 23:32:13,796 INFO Email sent to walidchkb@gmail.com
+2026-08-12 23:32:13,797 INFO Run complete: 0 tickers flagged
+2026-08-12 23:41:24,118 INFO Downloading 518 tickers, period=2mo
+2026-08-12 23:41:55,334 INFO Got usable data for 518/518 tickers
+2026-08-12 23:41:58,149 INFO Email sent to walidchkb@gmail.com
+2026-08-12 23:41:58,149 INFO Run complete: 0 tickers flagged
+2026-08-12 23:50:26,139 INFO Downloading 518 tickers, period=2mo
+2026-08-12 23:50:54,094 INFO Got usable data for 518/518 tickers
+2026-08-12 23:50:54,738 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-12 23:57:02,426 INFO Downloading 518 tickers, period=2mo
+2026-08-12 23:57:22,956 INFO Got usable data for 518/518 tickers
+2026-08-12 23:57:23,573 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-13 00:00:14,565 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:00:28,033 INFO Got usable data for 518/518 tickers
+2026-08-13 00:00:28,634 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-13 00:00:54,709 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:01:19,171 INFO Got usable data for 518/518 tickers
+2026-08-13 00:01:19,754 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-13 00:01:30,918 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:01:40,636 INFO Got usable data for 518/518 tickers
+2026-08-13 00:01:41,027 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-13 00:13:37,926 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:13:52,900 INFO Got usable data for 518/518 tickers
+2026-08-13 00:13:53,413 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 487, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 456, in send_email
+    server.sendmail(config["sender_email"], config["recipient_email"], msg.as_string())
+                                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\message.py", line 188, in as_string
+    g.flatten(self, unixfrom=unixfrom)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 115, in flatten
+    self._write(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 198, in _write
+    self._write_headers(msg)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\generator.py", line 225, in _write_headers
+    self.write(self.policy.fold(h, v))
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 326, in fold
+    return self._fold(name, value, sanitize=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\email\_policybase.py", line 369, in _fold
+    parts.append(h.encode(linesep=self.linesep, maxlinelen=maxlinelen))
+                 ^^^^^^^^
+AttributeError: 'list' object has no attribute 'encode'
+2026-08-13 00:19:21,428 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-13 00:20:05,976 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:20:14,374 INFO Got usable data for 518/518 tickers
+2026-08-13 00:20:15,858 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-13 00:20:15,859 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-13 00:20:52,464 INFO Downloading 518 tickers, period=2mo
+2026-08-13 00:21:00,591 INFO Got usable data for 518/518 tickers
+2026-08-13 00:21:02,053 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-13 00:21:02,055 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-13 22:30:13,116 INFO Downloading 518 tickers, period=2mo
+2026-08-13 22:30:42,180 INFO Got usable data for 518/518 tickers
+2026-08-13 22:30:44,008 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-13 22:30:44,009 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-14 22:30:12,819 INFO Downloading 518 tickers, period=2mo
+2026-08-14 22:30:44,495 INFO Got usable data for 518/518 tickers
+2026-08-14 22:30:46,923 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-14 22:30:46,924 INFO Run complete: 2 tickers flagged, 0 with unusual options activity
+2026-08-17 22:30:13,194 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000001F69C256010>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F69C256010>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F69C256010>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-08-17 22:51:55,431 INFO Downloading 518 tickers, period=2mo
+2026-08-17 22:52:41,202 INFO Got usable data for 518/518 tickers
+2026-08-17 22:52:43,679 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-17 22:52:43,680 INFO Run complete: 1 tickers flagged, 0 with unusual options activity
+2026-08-18 22:30:14,688 INFO Downloading 518 tickers, period=2mo
+2026-08-18 22:30:48,682 INFO Got usable data for 518/518 tickers
+2026-08-18 22:30:51,082 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-18 22:30:51,083 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-21 22:27:57,502 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x00000235C0103450>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000235C0103450>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000235C0103450>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-08-21 22:30:12,467 INFO Downloading 518 tickers, period=2mo
+2026-08-21 22:30:57,185 INFO Got usable data for 518/518 tickers
+2026-08-21 22:30:59,720 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-21 22:30:59,722 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-25 02:36:17,499 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000001C7D06C8090>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001C7D06C8090>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001C7D06C8090>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-08-25 22:44:02,265 INFO Downloading 518 tickers, period=2mo
+2026-08-25 22:45:28,814 INFO Got usable data for 518/518 tickers
+2026-08-25 22:45:36,547 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-25 22:45:36,549 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-26 22:30:15,040 INFO Downloading 518 tickers, period=2mo
+2026-08-26 22:30:57,537 INFO Got usable data for 518/518 tickers
+2026-08-26 22:31:01,684 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-26 22:31:01,686 INFO Run complete: 1 tickers flagged, 1 with unusual options activity
+2026-08-28 20:02:23,429 INFO Downloading 518 tickers, period=2mo
+2026-08-28 20:03:08,479 INFO Got usable data for 518/518 tickers
+2026-08-28 20:03:10,389 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-28 20:03:10,391 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-08-28 22:30:14,052 INFO Downloading 518 tickers, period=2mo
+2026-08-28 22:30:49,651 INFO Got usable data for 518/518 tickers
+2026-08-28 22:30:54,032 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-08-28 22:30:54,032 INFO Run complete: 1 tickers flagged, 0 with unusual options activity
+2026-09-01 22:40:31,609 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x0000021839B6DC50>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021839B6DC50>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021839B6DC50>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-09-01 22:41:46,841 INFO Downloading 518 tickers, period=2mo
+2026-09-01 22:42:25,252 INFO Got usable data for 518/518 tickers
+2026-09-01 22:42:27,090 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-01 22:42:27,091 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-01 22:45:57,520 INFO Downloading 518 tickers, period=2mo
+2026-09-01 22:46:16,447 ERROR $UNH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,451 ERROR $GEN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,452 ERROR $APTV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,452 ERROR $DECK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,453 ERROR $KMI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,456 ERROR $WSM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,467 ERROR $VRTX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,473 ERROR $CRH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,482 ERROR $TDG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,486 ERROR $DLTR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,487 ERROR $ICE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,488 ERROR $CME: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,498 ERROR $CAH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,500 ERROR $LNT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,511 ERROR $ZTS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,515 ERROR $CHRW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,516 ERROR $PCAR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,521 ERROR $QCOM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,526 ERROR $COR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,529 ERROR $EXPD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,532 ERROR $A: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,544 ERROR $GS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,548 ERROR $WMT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,555 ERROR $TER: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,557 ERROR $GPC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,559 ERROR $FICO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,566 ERROR $SYY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,568 ERROR $UBER: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,572 ERROR $BMY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,578 ERROR $ALAB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,581 ERROR $VLTO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,584 ERROR $FDS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,590 ERROR $TPL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,593 ERROR $VRSN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,610 ERROR $APD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,613 ERROR $LH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,618 ERROR $ARM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,620 ERROR $T: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,622 ERROR $CARR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,622 ERROR $MRK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,635 ERROR $PLTR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,639 ERROR $VICI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,640 ERROR $FOXA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,645 ERROR $J: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,649 ERROR $MAR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,654 ERROR $NBIS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,660 ERROR $APP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,664 ERROR $ABBV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,667 ERROR $VMRK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,671 ERROR $INTC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,686 ERROR $ADI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,690 ERROR $MOS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,693 ERROR $CVNA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,700 ERROR $TECH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,704 ERROR $ON: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,704 ERROR $TKO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,718 ERROR $TTWO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,723 ERROR $FITB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,726 ERROR $COIN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,729 ERROR $KR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,733 ERROR $OMC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,737 ERROR $IBKR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,741 ERROR $IBM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,744 ERROR $BNY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,752 ERROR $NCLH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,752 ERROR $WBD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,758 ERROR $FERG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,764 ERROR $AES: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,767 ERROR $CRL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,771 ERROR $F: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,776 ERROR $NWS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,782 ERROR $COP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,784 ERROR $AWK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,788 ERROR $MA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,794 ERROR $D: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,796 ERROR $CDW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,805 ERROR $BSX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,807 ERROR $MNST: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,808 ERROR $EXE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,812 ERROR $STX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,820 ERROR $WMB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,824 ERROR $PTC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,825 ERROR $CBRE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,833 ERROR $GDDY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,836 ERROR $STLD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,842 ERROR $CB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,847 ERROR $SHOP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,848 ERROR $SWK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,853 ERROR $GWW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,863 ERROR $GE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,867 ERROR $Q: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,868 ERROR $EBAY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,869 ERROR $PEG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,876 ERROR $EL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,887 ERROR $DGX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,887 ERROR $OTIS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,893 ERROR $HSY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,894 ERROR $EQT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,899 ERROR $MCO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,904 ERROR $DVN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,909 ERROR $CMCSA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,909 ERROR $TGT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,917 ERROR $CLX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,923 ERROR $IDXX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,924 ERROR $CPAY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,929 ERROR $WAT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,933 ERROR $TT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,936 ERROR $SMCI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,947 ERROR $REG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,949 ERROR $SLB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,954 ERROR $CTAS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,960 ERROR $PH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,968 ERROR $HON: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,970 ERROR $UDR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,975 ERROR $CVX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,980 ERROR $LRCX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,982 ERROR $KHC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,989 ERROR $FISV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,991 ERROR $KKR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:16,997 ERROR $RKLB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,001 ERROR $TEL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,006 ERROR $TAP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,017 ERROR $PPL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,020 ERROR $BKNG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,022 ERROR $NEM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,026 ERROR $ITW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,033 ERROR $LII: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,037 ERROR $PGR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,040 ERROR $UNP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,045 ERROR $WELL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,051 ERROR $ETR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,053 ERROR $RSG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,061 ERROR $RJF: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,064 ERROR $CHTR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,066 ERROR $ABT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,069 ERROR $AON: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,079 ERROR $WTW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,084 ERROR $ALLE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,089 ERROR $HD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,096 ERROR $PANW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,102 ERROR $CRWV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,103 ERROR $BDX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,108 ERROR $AMD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,110 ERROR $FLEX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,117 ERROR $MRSH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,122 ERROR $FDX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,125 ERROR $CBOE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,133 ERROR $CMI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,137 ERROR $SNPS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,145 ERROR $ALB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,149 ERROR $DXCM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,151 ERROR $NVDA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,164 ERROR $FFIV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,168 ERROR $WFC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,170 ERROR $NWSA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,173 ERROR $GEV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,177 ERROR $FOX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,178 ERROR $CRWD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,184 ERROR $BAC: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,189 ERROR $AEP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,194 ERROR $CCI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,198 ERROR $TRI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,202 ERROR $AVGO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,207 ERROR $CVS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,211 ERROR $BLK: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,214 ERROR $INVH: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,218 ERROR $TRGP: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,227 ERROR $BF-B: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,228 ERROR $DRI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,234 ERROR $CFG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,236 ERROR $NVR: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,241 ERROR $GLW: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,246 ERROR $IQV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,249 ERROR $CTVA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,254 ERROR $NFLX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,257 ERROR $TSCO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,262 ERROR $PG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,266 ERROR $ARE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,269 ERROR $VST: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,276 ERROR $FTV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,280 ERROR $LIN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,281 ERROR $ODFL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,287 ERROR $SO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,291 ERROR $HPE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,296 ERROR $PFE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,304 ERROR $WM: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,309 ERROR $MDT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,309 ERROR $AME: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,312 ERROR $ISRG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,317 ERROR $AIZ: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,325 ERROR $O: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,327 ERROR $KMB: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,334 ERROR $STZ: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,338 ERROR $MRVL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,340 ERROR $AMAT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,349 ERROR $REGN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,351 ERROR $JCI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,354 ERROR $TJX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,359 ERROR $NXPI: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,366 ERROR $ESS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,369 ERROR $ECL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,370 ERROR $INTU: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,372 ERROR $PFG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,383 ERROR $TSLA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,383 ERROR $PPG: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,392 ERROR $MET: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,395 ERROR $IFF: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,397 ERROR $LUV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,406 ERROR $ORCL: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,408 ERROR $JBHT: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,412 ERROR $AEE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,419 ERROR $AZO: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,427 ERROR $APA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,429 ERROR $ELV: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,433 ERROR $AOS: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,437 ERROR $NEE: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:17,441 ERROR $CF: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:23,206 ERROR $AMZN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,258 ERROR $HOOD: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,260 ERROR $OXY: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,262 ERROR $RTX: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,264 ERROR $ETN: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,265 ERROR $MAA: possibly delisted; no price data found  (period=2mo)
+2026-09-01 22:46:29,275 ERROR 
+223 Failed downloads:
+2026-09-01 22:46:29,277 ERROR ['UNH', 'GEN', 'APTV', 'DECK', 'KMI', 'WSM', 'VRTX', 'CRH', 'TDG', 'DLTR', 'ICE', 'CME', 'CAH', 'LNT', 'ZTS', 'CHRW', 'PCAR', 'QCOM', 'COR', 'EXPD', 'A', 'GS', 'WMT', 'TER', 'GPC', 'FICO', 'SYY', 'UBER', 'BMY', 'ALAB', 'VLTO', 'FDS', 'TPL', 'VRSN', 'APD', 'LH', 'ARM', 'T', 'CARR', 'MRK', 'PLTR', 'VICI', 'FOXA', 'J', 'MAR', 'NBIS', 'APP', 'ABBV', 'VMRK', 'INTC', 'ADI', 'MOS', 'CVNA', 'TECH', 'ON', 'TKO', 'TTWO', 'FITB', 'COIN', 'KR', 'OMC', 'IBKR', 'IBM', 'BNY', 'NCLH', 'WBD', 'FERG', 'AES', 'CRL', 'F', 'NWS', 'COP', 'AWK', 'MA', 'D', 'CDW', 'BSX', 'MNST', 'EXE', 'STX', 'WMB', 'PTC', 'CBRE', 'GDDY', 'STLD', 'CB', 'SHOP', 'SWK', 'GWW', 'GE', 'Q', 'EBAY', 'PEG', 'EL', 'DGX', 'OTIS', 'HSY', 'EQT', 'MCO', 'CMCSA', 'DVN', 'TGT', 'CLX', 'IDXX', 'CPAY', 'WAT', 'TT', 'SMCI', 'REG', 'SLB', 'CTAS', 'PH', 'HON', 'UDR', 'CVX', 'LRCX', 'KHC', 'FISV', 'KKR', 'RKLB', 'TEL', 'TAP', 'PPL', 'BKNG', 'NEM', 'ITW', 'LII', 'PGR', 'UNP', 'WELL', 'ETR', 'RSG', 'RJF', 'CHTR', 'ABT', 'AON', 'WTW', 'ALLE', 'HD', 'PANW', 'CRWV', 'BDX', 'AMD', 'FLEX', 'MRSH', 'FDX', 'CBOE', 'CMI', 'SNPS', 'ALB', 'DXCM', 'NVDA', 'FFIV', 'WFC', 'NWSA', 'GEV', 'FOX', 'CRWD', 'BAC', 'AEP', 'CCI', 'TRI', 'AVGO', 'CVS', 'BLK', 'INVH', 'TRGP', 'BF-B', 'DRI', 'CFG', 'NVR', 'GLW', 'IQV', 'CTVA', 'NFLX', 'TSCO', 'PG', 'ARE', 'VST', 'FTV', 'LIN', 'ODFL', 'SO', 'HPE', 'PFE', 'WM', 'MDT', 'AME', 'ISRG', 'AIZ', 'O', 'KMB', 'STZ', 'MRVL', 'AMAT', 'REGN', 'JCI', 'TJX', 'NXPI', 'ESS', 'ECL', 'INTU', 'PFG', 'TSLA', 'PPG', 'MET', 'IFF', 'LUV', 'ORCL', 'JBHT', 'AEE', 'AZO', 'APA', 'ELV', 'AOS', 'NEE', 'CF', 'AMZN', 'HOOD', 'OXY', 'RTX', 'ETN', 'MAA']: possibly delisted; no price data found  (period=2mo)
+2026-09-01 23:04:34,209 INFO Got usable data for 295/518 tickers
+2026-09-01 23:08:54,629 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-01 23:08:54,629 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-03 15:16:35,315 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x0000021C5ECE03D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021C5ECE03D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021C5ECE03D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-09-04 23:53:04,689 INFO Downloading 518 tickers, period=2mo
+2026-09-04 23:53:32,871 INFO Got usable data for 518/518 tickers
+2026-09-04 23:53:35,028 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-04 23:53:35,033 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-04 23:58:04,607 INFO Downloading 518 tickers, period=2mo
+2026-09-04 23:58:34,276 INFO Got usable data for 518/518 tickers
+2026-09-04 23:58:36,100 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-04 23:58:36,103 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-07 22:30:13,663 INFO Downloading 518 tickers, period=2mo
+2026-09-07 22:30:51,920 INFO Got usable data for 518/518 tickers
+2026-09-07 22:30:53,944 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-07 22:30:53,945 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-08 22:00:55,532 INFO Downloading 518 tickers, period=2mo
+2026-09-08 22:01:32,780 INFO Got usable data for 518/518 tickers
+2026-09-08 22:01:35,415 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-08 22:01:35,417 INFO Run complete: 0 tickers flagged, 0 with unusual options activity
+2026-09-08 22:03:14,745 INFO Downloading 518 tickers, period=2mo
+2026-09-08 22:03:57,736 INFO Got usable data for 518/518 tickers
+2026-09-08 22:04:03,084 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-08 22:04:03,086 INFO Run complete: 2 tickers flagged, 0 with unusual options activity
+2026-09-08 22:05:14,898 INFO Downloading 518 tickers, period=2mo
+2026-09-08 22:05:44,999 INFO Got usable data for 518/518 tickers
+2026-09-08 22:05:47,353 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-08 22:05:47,360 INFO Run complete: 2 tickers flagged, 0 with unusual options activity
+2026-09-08 22:30:06,548 INFO Downloading 518 tickers, period=2mo
+2026-09-08 22:30:27,629 INFO Got usable data for 518/518 tickers
+2026-09-08 22:30:30,640 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-08 22:30:30,641 INFO Run complete: 2 tickers flagged, 0 with unusual options activity
+2026-09-10 22:19:04,078 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000002E2514920D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002E2514920D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002E2514920D0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+2026-09-10 22:30:19,805 INFO Downloading 518 tickers, period=2mo
+2026-09-10 22:30:44,583 ERROR $SHW: possibly delisted; no price data found  (period=2mo)
+2026-09-10 22:30:50,835 ERROR $LMT: possibly delisted; no price data found  (period=2mo)
+2026-09-10 22:31:12,204 ERROR $MAS: possibly delisted; no price data found  (period=2mo)
+2026-09-10 22:31:12,210 ERROR 
+3 Failed downloads:
+2026-09-10 22:31:12,211 ERROR ['SHW', 'LMT', 'MAS']: possibly delisted; no price data found  (period=2mo)
+2026-09-10 22:31:14,008 INFO Got usable data for 515/518 tickers
+2026-09-10 22:31:18,151 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-10 22:31:18,153 INFO Run complete: 5 tickers flagged, 1 with unusual options activity
+2026-09-13 21:04:00,212 INFO Downloading 518 tickers, period=2mo
+2026-09-13 21:05:03,672 INFO Got usable data for 518/518 tickers
+2026-09-13 21:05:14,537 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-13 21:05:14,537 INFO Run complete: 7 tickers flagged, 0 with unusual options activity
+2026-09-14 22:30:12,218 INFO Downloading 518 tickers, period=2mo
+2026-09-14 22:30:42,965 INFO Got usable data for 518/518 tickers
+2026-09-14 22:30:45,733 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-14 22:30:45,734 INFO Run complete: 1 tickers flagged, 0 with unusual options activity
+2026-09-15 22:50:39,594 INFO Downloading 518 tickers, period=2mo
+2026-09-15 22:51:13,009 INFO Downloading 518 tickers, period=2mo
+2026-09-15 22:51:30,437 INFO Got usable data for 518/518 tickers
+2026-09-15 22:51:33,906 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-15 22:51:33,907 INFO Run complete: 3 tickers flagged, 0 with unusual options activity
+2026-09-15 22:51:44,550 INFO Got usable data for 518/518 tickers
+2026-09-15 22:51:47,452 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-15 22:51:47,452 INFO Run complete: 3 tickers flagged, 0 with unusual options activity
+2026-09-15 22:58:57,380 INFO Downloading 518 tickers, period=2mo
+2026-09-15 22:59:12,703 ERROR $KEYS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,709 ERROR $EXPD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,717 ERROR $LHX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,722 ERROR $SO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,723 ERROR $KO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,767 ERROR $MAA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,774 ERROR $KR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,776 ERROR $GOOG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,778 ERROR $JNJ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,787 ERROR $AWK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,802 ERROR $CTVA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,804 ERROR $TDG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,813 ERROR $HOOD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,814 ERROR $JKHY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,827 ERROR $PGR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,833 ERROR $SBAC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,840 ERROR $PFG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,848 ERROR $MAS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,858 ERROR $MU: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,865 ERROR $TMO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,869 ERROR $BAX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,881 ERROR $TEL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,890 ERROR $AVGO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,897 ERROR $TRMB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,906 ERROR $WRB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,910 ERROR $MCO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,922 ERROR $ES: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,929 ERROR $VLO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,932 ERROR $HPE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,942 ERROR $PLTR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,949 ERROR $WM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,952 ERROR $TAP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,959 ERROR $NCLH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,974 ERROR $HRL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,980 ERROR $DAL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,985 ERROR $TXN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:12,995 ERROR $AXON: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,000 ERROR $ELV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,010 ERROR $KMB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,023 ERROR $LYB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,034 ERROR $BKR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,034 ERROR $CPAY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,037 ERROR $DE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,047 ERROR $MSTR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,056 ERROR $CTSH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,063 ERROR $LVS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,073 ERROR $IFF: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,078 ERROR $CRWD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,083 ERROR $CAH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,096 ERROR $UDR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,103 ERROR $USB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,108 ERROR $KDP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,121 ERROR $FRT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,131 ERROR $LULU: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,136 ERROR $EL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,141 ERROR $BRK-B: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,151 ERROR $MDT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,157 ERROR $CRWV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,168 ERROR $XOM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,176 ERROR $ALNY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,186 ERROR $CSGP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,193 ERROR $ADP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,202 ERROR $T: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,211 ERROR $LEN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,215 ERROR $NWS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,224 ERROR $EXPE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,237 ERROR $EW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,241 ERROR $RVTY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,247 ERROR $F: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,260 ERROR $WMB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,270 ERROR $MCHP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,275 ERROR $CMCSA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,278 ERROR $MRNA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,282 ERROR $PLD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,299 ERROR $J: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,300 ERROR $BRO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,317 ERROR $AIG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,321 ERROR $PDD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,326 ERROR $OMC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,342 ERROR $GPC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,351 ERROR $SW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,357 ERROR $EXR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,367 ERROR $AVY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,379 ERROR $GNRC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,388 ERROR $DLTR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,393 ERROR $TRI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,404 ERROR $GEN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,411 ERROR $AOS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,413 ERROR $APO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,428 ERROR $ICE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,437 ERROR $AFL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,445 ERROR $ANET: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,460 ERROR $TSCO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,466 ERROR $COIN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,468 ERROR $VICI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,481 ERROR $IBKR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,488 ERROR $DVN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,495 ERROR $DDOG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,507 ERROR $RSG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,519 ERROR $CPRT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,526 ERROR $PCAR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,531 ERROR $GS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,535 ERROR $VMC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,538 ERROR $PHM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,548 ERROR $NBIS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,558 ERROR $QCOM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,565 ERROR $BKNG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,573 ERROR $SCHW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,580 ERROR $CME: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,587 ERROR $FIX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,596 ERROR $CVNA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,606 ERROR $PG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,613 ERROR $EG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,618 ERROR $PH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,629 ERROR $GL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,635 ERROR $PNW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,639 ERROR $COR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,645 ERROR $COF: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,656 ERROR $FSLR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,664 ERROR $CMS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,672 ERROR $CFG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,681 ERROR $MRVL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,689 ERROR $CVX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,699 ERROR $AMP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,705 ERROR $GDDY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,714 ERROR $ZTS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,724 ERROR $CNC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,726 ERROR $SYY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,733 ERROR $FOX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,745 ERROR $CMI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,752 ERROR $PCG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,758 ERROR $NFLX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,772 ERROR $STX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,786 ERROR $STLD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,790 ERROR $UHS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,796 ERROR $MET: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,815 ERROR $CASY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,820 ERROR $NWSA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,827 ERROR $ALB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,836 ERROR $ORLY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,838 ERROR $AON: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,846 ERROR $RJF: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,855 ERROR $HONA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,859 ERROR $ATO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,869 ERROR $IP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,880 ERROR $WMT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,883 ERROR $NVDA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,891 ERROR $CRM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,897 ERROR $LMT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,915 ERROR $MCK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,926 ERROR $KIM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,926 ERROR $SBUX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,933 ERROR $BALL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,944 ERROR $D: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,956 ERROR $WY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,959 ERROR $WBD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,962 ERROR $FISV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,965 ERROR $DGX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:13,972 ERROR $IVZ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,004 ERROR $RCL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,018 ERROR $ADSK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,023 ERROR $PYPL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,027 ERROR $TMUS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,031 ERROR $KVUE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,037 ERROR $ABNB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,040 ERROR $BA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,050 ERROR $JBL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,061 ERROR $NOC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,068 ERROR $XYZ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,076 ERROR $BLK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,080 ERROR $PSX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,088 ERROR $RDDT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,099 ERROR $AMAT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,106 ERROR $IQV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,111 ERROR $HD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,120 ERROR $AMZN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,129 ERROR $JBHT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,134 ERROR $NEE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,141 ERROR $AAPL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,162 ERROR $PSKY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,162 ERROR $TTWO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,172 ERROR $EOG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,178 ERROR $TXT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,180 ERROR $ARM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,191 ERROR $MELI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,202 ERROR $ALLE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,207 ERROR $IEX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,213 ERROR $STZ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,223 ERROR $CRH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,228 ERROR $HCA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,236 ERROR $PAYX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,249 ERROR $SLB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,258 ERROR $MCD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,265 ERROR $LITE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,272 ERROR $RKLB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,276 ERROR $SNPS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,293 ERROR $CF: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,300 ERROR $HAL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,308 ERROR $FOXA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,312 ERROR $GEV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,318 ERROR $NVR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,324 ERROR $KEY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,336 ERROR $CDW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,340 ERROR $SOLV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,346 ERROR $APTV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,363 ERROR $DASH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,364 ERROR $BAC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,364 ERROR $BSX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,376 ERROR $MPWR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,390 ERROR $FCX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,394 ERROR $LDOS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,404 ERROR $VMRK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,419 ERROR $UBER: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,423 ERROR $CSX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,429 ERROR $CTAS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,438 ERROR $BIIB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,445 ERROR $ARES: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,453 ERROR $ADM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,461 ERROR $DTE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,463 ERROR $XEL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,468 ERROR $CBRE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,481 ERROR $LUV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,489 ERROR $CVS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,495 ERROR $WAB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,503 ERROR $TYL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,508 ERROR $MSI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,514 ERROR $CAT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,530 ERROR $MA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,533 ERROR $FTNT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,546 ERROR $BR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,552 ERROR $AMD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,557 ERROR $ETR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,563 ERROR $APA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,571 ERROR $SPCX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,581 ERROR $GWW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,587 ERROR $PANW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,594 ERROR $LII: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,608 ERROR $GOOGL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,616 ERROR $LRCX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,627 ERROR $MTD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,629 ERROR $BX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,640 ERROR $VZ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,655 ERROR $GRMN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,659 ERROR $HUBB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,664 ERROR $TPR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,679 ERROR $MRK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,684 ERROR $NRG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,708 ERROR $TKO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,713 ERROR $KKR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,714 ERROR $MLM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,723 ERROR $VRSK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,732 ERROR $NTRS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,746 ERROR $RTX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,748 ERROR $ABBV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,755 ERROR $MDLZ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,758 ERROR $KMI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,765 ERROR $PNR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,779 ERROR $CMG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,787 ERROR $GLW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,790 ERROR $APH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,808 ERROR $FANG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,812 ERROR $VLTO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,812 ERROR $L: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,829 ERROR $ED: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,835 ERROR $APD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,854 ERROR $NXPI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,854 ERROR $LIN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,863 ERROR $Q: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,870 ERROR $STE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,875 ERROR $PWR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,882 ERROR $DRI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,893 ERROR $PEG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,898 ERROR $ABT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,908 ERROR $SHW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,914 ERROR $DG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,919 ERROR $SPG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,924 ERROR $BXP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,930 ERROR $DOW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,938 ERROR $RF: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,955 ERROR $DECK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,962 ERROR $ROK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,966 ERROR $AMGN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,970 ERROR $CDNS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,981 ERROR $BF-B: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,989 ERROR $OTIS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:14,992 ERROR $AMT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,001 ERROR $ADBE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,009 ERROR $INTC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,017 ERROR $MGM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,023 ERROR $INVH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,031 ERROR $SJM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,040 ERROR $ISRG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,042 ERROR $WAT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,050 ERROR $VRSN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,065 ERROR $COST: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,071 ERROR $LOW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,077 ERROR $AEP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,082 ERROR $GPN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,088 ERROR $V: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,096 ERROR $AZO: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,104 ERROR $ACN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,111 ERROR $CL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,117 ERROR $STT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,124 ERROR $ZBH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,130 ERROR $EFX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,138 ERROR $SYK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,152 ERROR $DLR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,158 ERROR $IRM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,163 ERROR $HSIC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,171 ERROR $CNP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,182 ERROR $IT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,209 ERROR $EME: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,213 ERROR $CHTR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,223 ERROR $CI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,229 ERROR $VTRS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,230 ERROR $BNY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,231 ERROR $CLX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,236 ERROR $PPG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,255 ERROR $VRT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,259 ERROR $TRV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,265 ERROR $HPQ: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,270 ERROR $OXY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,286 ERROR $DHI: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,288 ERROR $NKE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,290 ERROR $MNST: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,300 ERROR $ALAB: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,308 ERROR $TSN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,314 ERROR $EQIX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,320 ERROR $ODFL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,331 ERROR $REGN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,338 ERROR $IR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,344 ERROR $UAL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,361 ERROR $GD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,364 ERROR $TSLA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,373 ERROR $WFC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,375 ERROR $DUK: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,384 ERROR $LYV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,400 ERROR $A: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,405 ERROR $TDY: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,412 ERROR $WTW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,413 ERROR $PPL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,427 ERROR $DOC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,435 ERROR $FFIV: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,436 ERROR $CCEP: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,451 ERROR $NOW: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,456 ERROR $MOS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,463 ERROR $PRU: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,476 ERROR $DD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,485 ERROR $CBOE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,503 ERROR $MAR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,504 ERROR $DVA: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,514 ERROR $ALGN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,522 ERROR $GILD: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,528 ERROR $MS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,533 ERROR $WELL: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,544 ERROR $VRTX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,555 ERROR $TGT: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,563 ERROR $AEE: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,571 ERROR $HUM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,583 ERROR $HON: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,595 ERROR $VTR: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,604 ERROR $CIEN: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,611 ERROR $WST: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,618 ERROR $INTU: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,632 ERROR $EVRG: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,641 ERROR $PM: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,647 ERROR $META: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,650 ERROR $UNH: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:15,655 ERROR $EIX: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:17,654 ERROR $HAS: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:17,657 ERROR $GEHC: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:17,670 ERROR 
+371 Failed downloads:
+2026-09-15 22:59:17,670 ERROR ['KEYS', 'EXPD', 'LHX', 'SO', 'KO', 'MAA', 'KR', 'GOOG', 'JNJ', 'AWK', 'CTVA', 'TDG', 'HOOD', 'JKHY', 'PGR', 'SBAC', 'PFG', 'MAS', 'MU', 'TMO', 'BAX', 'TEL', 'AVGO', 'TRMB', 'WRB', 'MCO', 'ES', 'VLO', 'HPE', 'PLTR', 'WM', 'TAP', 'NCLH', 'HRL', 'DAL', 'TXN', 'AXON', 'ELV', 'KMB', 'LYB', 'BKR', 'CPAY', 'DE', 'MSTR', 'CTSH', 'LVS', 'IFF', 'CRWD', 'CAH', 'UDR', 'USB', 'KDP', 'FRT', 'LULU', 'EL', 'BRK-B', 'MDT', 'CRWV', 'XOM', 'ALNY', 'CSGP', 'ADP', 'T', 'LEN', 'NWS', 'EXPE', 'EW', 'RVTY', 'F', 'WMB', 'MCHP', 'CMCSA', 'MRNA', 'PLD', 'J', 'BRO', 'AIG', 'PDD', 'OMC', 'GPC', 'SW', 'EXR', 'AVY', 'GNRC', 'DLTR', 'TRI', 'GEN', 'AOS', 'APO', 'ICE', 'AFL', 'ANET', 'TSCO', 'COIN', 'VICI', 'IBKR', 'DVN', 'DDOG', 'RSG', 'CPRT', 'PCAR', 'GS', 'VMC', 'PHM', 'NBIS', 'QCOM', 'BKNG', 'SCHW', 'CME', 'FIX', 'CVNA', 'PG', 'EG', 'PH', 'GL', 'PNW', 'COR', 'COF', 'FSLR', 'CMS', 'CFG', 'MRVL', 'CVX', 'AMP', 'GDDY', 'ZTS', 'CNC', 'SYY', 'FOX', 'CMI', 'PCG', 'NFLX', 'STX', 'STLD', 'UHS', 'MET', 'CASY', 'NWSA', 'ALB', 'ORLY', 'AON', 'RJF', 'ATO', 'HONA', 'IP', 'WMT', 'NVDA', 'CRM', 'LMT', 'MCK', 'KIM', 'SBUX', 'BALL', 'D', 'WY', 'WBD', 'FISV', 'DGX', 'IVZ', 'RCL', 'ADSK', 'PYPL', 'TMUS', 'KVUE', 'ABNB', 'BA', 'JBL', 'NOC', 'XYZ', 'BLK', 'PSX', 'RDDT', 'AMAT', 'IQV', 'HD', 'AMZN', 'JBHT', 'NEE', 'AAPL', 'PSKY', 'TTWO', 'EOG', 'TXT', 'ARM', 'MELI', 'ALLE', 'IEX', 'STZ', 'CRH', 'HCA', 'PAYX', 'SLB', 'MCD', 'LITE', 'RKLB', 'SNPS', 'CF', 'HAL', 'FOXA', 'GEV', 'NVR', 'KEY', 'CDW', 'SOLV', 'APTV', 'DASH', 'BAC', 'BSX', 'MPWR', 'FCX', 'LDOS', 'VMRK', 'UBER', 'CSX', 'CTAS', 'BIIB', 'ARES', 'ADM', 'DTE', 'XEL', 'CBRE', 'LUV', 'CVS', 'WAB', 'TYL', 'MSI', 'CAT', 'MA', 'FTNT', 'BR', 'AMD', 'ETR', 'APA', 'SPCX', 'GWW', 'PANW', 'LII', 'GOOGL', 'LRCX', 'MTD', 'BX', 'VZ', 'GRMN', 'HUBB', 'TPR', 'MRK', 'NRG', 'TKO', 'KKR', 'MLM', 'VRSK', 'NTRS', 'RTX', 'ABBV', 'MDLZ', 'KMI', 'PNR', 'CMG', 'GLW', 'APH', 'FANG', 'VLTO', 'L', 'ED', 'APD', 'NXPI', 'LIN', 'Q', 'STE', 'PWR', 'DRI', 'PEG', 'ABT', 'SHW', 'DG', 'SPG', 'DOW', 'BXP', 'RF', 'DECK', 'ROK', 'AMGN', 'CDNS', 'BF-B', 'OTIS', 'AMT', 'ADBE', 'INTC', 'MGM', 'INVH', 'SJM', 'ISRG', 'WAT', 'VRSN', 'COST', 'LOW', 'AEP', 'GPN', 'V', 'AZO', 'ACN', 'CL', 'STT', 'ZBH', 'EFX', 'SYK', 'DLR', 'IRM', 'HSIC', 'CNP', 'IT', 'EME', 'CHTR', 'CI', 'VTRS', 'BNY', 'CLX', 'PPG', 'VRT', 'TRV', 'HPQ', 'OXY', 'DHI', 'NKE', 'MNST', 'ALAB', 'TSN', 'EQIX', 'ODFL', 'REGN', 'IR', 'UAL', 'GD', 'TSLA', 'WFC', 'DUK', 'LYV', 'A', 'TDY', 'WTW', 'PPL', 'DOC', 'FFIV', 'CCEP', 'NOW', 'MOS', 'PRU', 'DD', 'CBOE', 'MAR', 'DVA', 'ALGN', 'MS', 'GILD', 'WELL', 'VRTX', 'TGT', 'AEE', 'HUM', 'HON', 'VTR', 'CIEN', 'WST', 'INTU', 'EVRG', 'PM', 'META', 'UNH', 'EIX', 'HAS', 'GEHC']: possibly delisted; no price data found  (period=2mo)
+2026-09-15 22:59:19,569 INFO Got usable data for 147/518 tickers
+2026-09-15 22:59:19,693 WARNING Could not fetch option chain for HBAN
+2026-09-15 22:59:19,699 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 493, in main
+    send_email(subject, body, config)
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 460, in send_email
+    with smtplib.SMTP_SSL(config.get("smtp_server", "smtp.gmail.com"), config.get("smtp_port", 465)) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 1050, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 1056, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 827, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+2026-09-18 14:04:26,641 INFO Downloading 518 tickers, period=2mo
+2026-09-18 14:05:06,334 INFO Got usable data for 518/518 tickers
+2026-09-18 14:05:10,949 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com
+2026-09-18 14:05:10,949 INFO Run complete: 6 tickers flagged, 1 with unusual options activity
+2026-09-19 17:39:36,461 ERROR Scanner run failed
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 962, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x0000021FA2E15FD0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021FA2E15FD0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 470, in main
+    universe, meta = get_universe_and_metadata()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 95, in get_universe_and_metadata
+    sp500 = get_sp500_table()
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 73, in get_sp500_table
+    return pd.read_html(StringIO(_fetch_html(url)))[0]
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\OneDrive\wwwBunker\INVESTING\volume_scanner\scanner.py", line 66, in _fetch_html
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='en.wikipedia.org', port=443): Max retries exceeded with url: /wiki/List_of_S%26P_500_companies (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000021FA2E15FD0>: Failed to resolve 'en.wikipedia.org' ([Errno 11001] getaddrinfo failed)"))

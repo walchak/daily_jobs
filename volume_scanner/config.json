@@ -1,0 +1,11 @@
+{
+  "sender_email": "walidchakib44@gmail.com",
+  "app_password": "rzxg oosl stbn pfjc",
+  "recipient_email": ["walidchkb@gmail.com", "walidchakib44@gmail.com"],
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 465,
+  "volume_ratio_threshold": 1.7,
+  "price_change_threshold_pct": 0.5,
+  "lookback_days": 20,
+  "options_oi_ratio_threshold": 1.0
+}

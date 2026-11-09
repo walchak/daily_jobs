@@ -1,0 +1,181 @@
+2026-11-08 14:19:25,818 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:19:28,620 INFO 7 candidates: 0 matched, 0 skipped, rejected by {'pe': 6, 'ev_ebitda': 1}
+2026-11-08 14:19:28,625 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 0 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 14:21:19,563 ERROR Scan failed
+Traceback (most recent call last):
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 292, in load_config
+    config = json.loads(path.read_text(encoding="utf-8"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\walid\\AppData\\Local\\Temp\\claude\\a5849fc04c7c7f53\\67e677f8-77c2-4355-b4ff-2a31ceebd2cc\\scratchpad\\loose.json'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 672, in main
+    config = load_config(args.config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 294, in load_config
+    raise ConfigError(f"Cannot read {path}: {exc}") from exc
+ConfigError: Cannot read C:\Users\walid\AppData\Local\Temp\claude\a5849fc04c7c7f53\67e677f8-77c2-4355-b4ff-2a31ceebd2cc\scratchpad\loose.json: [Errno 2] No such file or directory: 'C:\\Users\\walid\\AppData\\Local\\Temp\\claude\\a5849fc04c7c7f53\\67e677f8-77c2-4355-b4ff-2a31ceebd2cc\\scratchpad\\loose.json'
+2026-11-08 14:22:40,066 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:22:46,777 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:22:49,609 INFO 7 candidates: 0 matched, 0 skipped, rejected by {'pe': 6, 'ev_ebitda': 1}
+2026-11-08 14:22:50,220 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:22:55,931 WARNING Sending email failed (attempt 2 of 3): Connection unexpectedly closed
+2026-11-08 14:23:06,453 ERROR Scan failed
+Traceback (most recent call last):
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 674, in main
+    scan(config, password, args.dry_run, args.force)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 647, in scan
+    send_email(config, password, subject, text_body, html_body)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 588, in send_email
+    with_retries(deliver, "Sending email")
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 316, in with_retries
+    return action()
+           ^^^^^^^^
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 585, in deliver
+    smtp.login(email["username"], password)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 739, in login
+    (code, resp) = self.auth(
+                   ^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 642, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 432, in docmd
+    return self.getreply()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 405, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-11-08 14:23:06,937 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:23:12,457 WARNING Sending email failed (attempt 2 of 3): Connection unexpectedly closed
+2026-11-08 14:23:12,789 INFO 82 candidates: 42 matched, 0 skipped, rejected by {'pe': 36, 'ev_ebitda': 4}
+2026-11-08 14:23:12,814 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 42 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 14:31:43,413 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:31:50,042 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 14:31:50,667 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:31:56,150 WARNING Sending email failed (attempt 2 of 3): Connection unexpectedly closed
+2026-11-08 14:32:06,664 ERROR Scan failed
+Traceback (most recent call last):
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 674, in main
+    scan(config, password, args.dry_run, args.force)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 647, in scan
+    send_email(config, password, subject, text_body, html_body)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 588, in send_email
+    with_retries(deliver, "Sending email")
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 316, in with_retries
+    return action()
+           ^^^^^^^^
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 585, in deliver
+    smtp.login(email["username"], password)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 739, in login
+    (code, resp) = self.auth(
+                   ^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 642, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 432, in docmd
+    return self.getreply()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 405, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-11-08 14:32:07,197 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:32:12,711 WARNING Sending email failed (attempt 2 of 3): Connection unexpectedly closed
+2026-11-08 14:32:22,205 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:32:29,172 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 14:32:29,735 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:32:35,213 WARNING Sending email failed (attempt 2 of 3): Connection unexpectedly closed
+2026-11-08 14:32:45,701 ERROR Scan failed
+Traceback (most recent call last):
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 674, in main
+    scan(config, password, args.dry_run, args.force)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 647, in scan
+    send_email(config, password, subject, text_body, html_body)
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 588, in send_email
+    with_retries(deliver, "Sending email")
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 316, in with_retries
+    return action()
+           ^^^^^^^^
+  File "C:\wwwBunker\INVESTING\losers_filter\losers_filter.py", line 585, in deliver
+    smtp.login(email["username"], password)
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 739, in login
+    (code, resp) = self.auth(
+                   ^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 642, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 432, in docmd
+    return self.getreply()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\walid\AppData\Local\Programs\Python\Python311\Lib\smtplib.py", line 405, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-11-08 14:32:46,254 WARNING Sending email failed (attempt 1 of 3): Connection unexpectedly closed
+2026-11-08 14:33:25,570 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:33:32,433 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 14:33:34,131 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com: Losers Fri 6 Nov 2026: 6 matches
+2026-11-08 14:41:07,670 INFO Session 2026-11-06 was already emailed, nothing sent
+2026-11-08 14:42:22,391 INFO Scanning session 2026-11-06 (market state CLOSED)
+2026-11-08 14:42:29,177 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 14:42:29,180 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 6 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:19:24,921 INFO US: scanning session 2026-11-06
+2026-11-08 15:19:31,774 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 15:19:31,779 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 6 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:19:34,022 INFO EU: scanning session 2026-11-06
+2026-11-08 15:19:35,695 INFO 4 candidates: 1 matched, 0 skipped, rejected by {'company_country': 3}
+2026-11-08 15:19:35,726 INFO Dry run, no email sent. Subject: EU losers Fri 6 Nov 2026: 1 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:26:02,398 INFO EU: scanning session 2026-11-06
+2026-11-08 15:26:40,342 INFO 95 candidates: 36 matched, 0 skipped, rejected by {'company_country': 59}
+2026-11-08 15:26:40,365 INFO Dry run, no email sent. Subject: EU losers Fri 6 Nov 2026: 36 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:26:42,707 INFO EU: scanning session 2026-11-06
+2026-11-08 15:26:44,354 INFO 4 candidates: 1 matched, 0 skipped, rejected by {'company_country': 3}
+2026-11-08 15:26:44,394 INFO Dry run, no email sent. Subject: EU losers Fri 6 Nov 2026: 1 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:26:46,229 INFO US: scanning session 2026-11-06
+2026-11-08 15:26:53,062 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 15:26:53,069 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 6 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:27:12,104 INFO EU: session 2026-11-06 was already emailed, nothing sent
+2026-11-08 15:27:23,750 INFO US: session 2026-11-06 was already emailed, nothing sent
+2026-11-08 15:29:53,702 INFO US: session 2026-11-06 was already emailed, nothing sent
+2026-11-08 15:30:30,191 INFO US: session 2026-11-06 was already emailed, nothing sent
+2026-11-08 15:33:35,299 INFO US: scanning session 2026-11-06
+2026-11-08 15:33:42,178 INFO 17 candidates: 6 matched, 0 skipped, rejected by {'pe': 10, 'gross_margin': 1}
+2026-11-08 15:33:42,183 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 6 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 15:33:44,420 INFO EU: scanning session 2026-11-06
+2026-11-08 15:33:46,112 INFO 4 candidates: 1 matched, 0 skipped, rejected by {'company_country': 3}
+2026-11-08 15:33:46,140 INFO Dry run, no email sent. Subject: EU losers Fri 6 Nov 2026: 1 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 16:43:35,835 INFO Session 2026-11-06 was already emailed, nothing sent
+2026-11-08 16:59:26,670 INFO USA: scanning session 2026-11-06
+2026-11-08 16:59:47,365 INFO USA: 6777 listings, 148 decliners, 6 matched, 0 skipped, rejected by {'market_cap_millions': 127, 'pe': 10, 'stale_quote': 4, 'gross_margin': 1}
+2026-11-08 16:59:47,391 INFO Europe: scanning session 2026-11-06
+2026-11-08 17:00:18,221 INFO Europe: 9266 listings, 132 decliners, 2 matched, 0 skipped, rejected by {'market_cap_millions': 60, 'secondary_listing': 28, 'company_country': 27, 'stale_quote': 13, 'pe': 2}
+2026-11-08 17:00:18,258 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 8 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 17:13:19,599 INFO USA: scanning session 2026-11-06
+2026-11-08 17:13:41,205 INFO USA: 6777 listings, 148 decliners, 6 matched, 0 skipped, rejected by {'market_cap_millions': 127, 'pe': 10, 'stale_quote': 4, 'gross_margin': 1}
+2026-11-08 17:13:41,256 INFO Europe: scanning session 2026-11-06
+2026-11-08 17:14:11,516 INFO Europe: 9266 listings, 132 decliners, 2 matched, 0 skipped, rejected by {'market_cap_millions': 60, 'secondary_listing': 28, 'company_country': 27, 'stale_quote': 13, 'pe': 2}
+2026-11-08 17:14:11,589 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 8 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 17:15:29,721 INFO Session 2026-11-06 was already emailed, nothing sent
+2026-11-08 17:16:22,262 INFO Session 2026-11-06 was already emailed, nothing sent
+2026-11-08 17:17:36,080 INFO USA: scanning session 2026-11-06
+2026-11-08 17:17:56,478 INFO USA: 6777 listings, 148 decliners, 6 matched, 0 skipped, rejected by {'market_cap_millions': 127, 'pe': 10, 'stale_quote': 4, 'gross_margin': 1}
+2026-11-08 17:17:56,494 INFO Europe: scanning session 2026-11-06
+2026-11-08 17:18:27,076 INFO Europe: 9266 listings, 132 decliners, 2 matched, 0 skipped, rejected by {'market_cap_millions': 60, 'secondary_listing': 28, 'company_country': 27, 'stale_quote': 13, 'pe': 2}
+2026-11-08 17:18:27,102 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 8 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 17:19:27,477 INFO Session 2026-11-06 was already emailed, nothing sent
+2026-11-08 17:20:00,016 INFO USA: scanning session 2026-11-06
+2026-11-08 17:20:20,462 INFO USA: 6777 listings, 148 decliners, 6 matched, 0 skipped, rejected by {'market_cap_millions': 127, 'pe': 10, 'stale_quote': 4, 'gross_margin': 1}
+2026-11-08 17:20:20,486 INFO Europe: scanning session 2026-11-06
+2026-11-08 17:20:50,104 INFO Europe: 9266 listings, 132 decliners, 2 matched, 0 skipped, rejected by {'market_cap_millions': 60, 'secondary_listing': 28, 'company_country': 27, 'stale_quote': 13, 'pe': 2}
+2026-11-08 17:20:50,168 INFO Dry run, no email sent. Subject: Losers Fri 6 Nov 2026: 8 matches. Preview: C:\wwwBunker\INVESTING\losers_filter\preview.html
+2026-11-08 17:22:38,903 INFO USA: scanning session 2026-11-06
+2026-11-08 17:22:59,890 INFO USA: 6777 listings, 148 decliners, 6 matched, 0 skipped, rejected by {'market_cap_millions': 127, 'pe': 10, 'stale_quote': 4, 'gross_margin': 1}
+2026-11-08 17:22:59,915 INFO Europe: scanning session 2026-11-06
+2026-11-08 17:23:28,163 INFO Europe: 9266 listings, 132 decliners, 2 matched, 0 skipped, rejected by {'market_cap_millions': 60, 'secondary_listing': 28, 'company_country': 27, 'stale_quote': 13, 'pe': 2}
+2026-11-08 17:23:29,939 INFO Email sent to walidchkb@gmail.com, walidchakib44@gmail.com: Losers Fri 6 Nov 2026: 8 matches

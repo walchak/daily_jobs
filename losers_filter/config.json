@@ -1,0 +1,106 @@
+{
+  "markets": [
+    {
+      "title": "USA",
+      "universe": {
+        "regions": ["us"],
+        "exchanges": ["NMS", "NGM", "NCM", "NYQ", "ASE"],
+        "reference_symbols": ["SPY"],
+        "company_countries": [],
+        "one_listing_per_company": false,
+        "filter_currency": "USD"
+      },
+      "filters": {
+        "down_pct": { "min": 10, "max": null },
+        "market_cap_millions": { "min": 1500, "max": null },
+        "margins": {
+          "gross": { "min": 30, "max": null },
+          "operating": { "min": 10, "max": null },
+          "net": { "min": 2, "max": null },
+          "ebitda": { "min": null, "max": null }
+        },
+        "pe": { "min": null, "max": 40 },
+        "ev_ebitda": { "min": 1, "max": 25 },
+        "exclude_when_missing": true
+      },
+      "columns": [
+        "symbol",
+        "name",
+        "sector",
+        "change_pct",
+        "price",
+        "market_cap",
+        "pe",
+        "ev_ebitda",
+        "gross_margin",
+        "net_margin",
+        "relative_volume",
+        "from_52w_high",
+        "earnings_date"
+      ]
+    },
+    {
+      "title": "Europe",
+      "universe": {
+        "regions": ["at", "be", "ch", "cz", "de", "dk", "ee", "es", "fi", "fr", "gb", "gr", "hu", "ie", "is", "it", "lt", "lv", "nl", "no", "pl", "pt", "ro", "se"],
+        "exchanges": ["VIE", "BRU", "EBS", "PRA", "GER", "CPH", "TAL", "MCE", "HEL", "PAR", "LSE", "ATH", "BUD", "ISE", "ICE", "MIL", "LIT", "RIS", "AMS", "OSL", "WSE", "LIS", "BVB", "STO"],
+        "reference_symbols": ["^FCHI", "^GDAXI", "^IBEX", "FTSEMIB.MI", "^AEX", "^FTSE", "^SSMI", "^OMX"],
+        "company_countries": [
+          "Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czech Republic", "Denmark", "Estonia",
+          "Finland", "France", "Germany", "Gibraltar", "Greece", "Guernsey", "Hungary", "Iceland", "Ireland",
+          "Isle of Man", "Italy", "Jersey", "Latvia", "Liechtenstein", "Lithuania", "Luxembourg", "Malta",
+          "Monaco", "Netherlands", "Norway", "Poland", "Portugal", "Romania", "Slovakia", "Slovenia", "Spain",
+          "Sweden", "Switzerland", "United Kingdom"
+        ],
+        "one_listing_per_company": true,
+        "filter_currency": "EUR"
+      },
+      "filters": {
+        "down_pct": { "min": 10, "max": null },
+        "market_cap_millions": { "min": 1500, "max": null },
+        "margins": {
+          "gross": { "min": 30, "max": null },
+          "operating": { "min": 10, "max": null },
+          "net": { "min": 2, "max": null },
+          "ebitda": { "min": null, "max": null }
+        },
+        "pe": { "min": null, "max": 40 },
+        "ev_ebitda": { "min": 1, "max": 25 },
+        "exclude_when_missing": true
+      },
+      "columns": [
+        "symbol",
+        "name",
+        "exchange",
+        "sector",
+        "change_pct",
+        "price",
+        "market_cap",
+        "pe",
+        "ev_ebitda",
+        "gross_margin",
+        "net_margin",
+        "relative_volume",
+        "from_52w_high",
+        "earnings_date"
+      ]
+    }
+  ],
+  "report": {
+    "subject": "Losers {date}: {count} matches",
+    "sort_by": "change_pct",
+    "sort_order": "asc",
+    "max_rows": 5,
+    "include_business_summary": false,
+    "include_criteria": true,
+    "send_when_empty": true
+  },
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "security": "starttls",
+    "username": "walidchakib44@gmail.com",
+    "from": "walidchakib44@gmail.com",
+    "to": ["walidchkb@gmail.com", "walidchakib44@gmail.com"]
+  }
+}
