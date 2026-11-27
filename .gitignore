@@ -1,0 +1,7 @@
+losers_filter/*.json
+losers_filter/*.md
+losers_filter/*.pdf
+volume_scanner/*.json
+volume_scanner/*.md
+volume_scanner/*.pdf
+./*.log

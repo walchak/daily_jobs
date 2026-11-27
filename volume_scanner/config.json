@@ -1,7 +1,7 @@
 {
   "sender_email": "walidchakib44@gmail.com",
   "app_password": "rzxg oosl stbn pfjc",
-  "recipient_email": ["walidchkb@gmail.com", "walidchakib44@gmail.com"],
+  "recipient_email": ["walidchkb@gmail.com", "walidchakib44@gmail.com","mathilde.delavoye@yahoo.fr"],
   "smtp_server": "smtp.gmail.com",
   "smtp_port": 465,
   "volume_ratio_threshold": 1.7,
