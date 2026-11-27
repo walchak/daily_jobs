@@ -1,7 +1,17 @@
-losers_filter/*.json
-losers_filter/*.md
-losers_filter/*.pdf
-volume_scanner/*.json
-volume_scanner/*.md
-volume_scanner/*.pdf
-./*.log
+# secrets / config
+*.json
+.env
+
+# docs & outputs
+*.pdf
+*.md
+!README.md
+
+# logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
