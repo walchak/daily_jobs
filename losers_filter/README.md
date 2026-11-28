@@ -2,11 +2,21 @@
 
 Each weeknight this scans the USA and all European stock exchanges for the day's decliners, keeps the ones that pass your filters, and sends one email with a titled section for each market. Data comes from Yahoo Finance through `yfinance`.
 
+## Folders
+
+| Folder | Contents |
+| --- | --- |
+| `config/` | `config.json` (markets, filters, report, email) and `secrets.json` (SMTP password). |
+| `src/` | `losers_filter.py` and `register_task.ps1`. |
+| `history/` | `history.txt` (every match), `losers_filter.log`, `state.json` (last session emailed) and `preview.html` (last dry run). |
+
+Run every command from this folder, the one holding `README.md`.
+
 ## Setup
 
 1. Install dependencies: `python -m pip install -r requirements.txt`
-2. Create a Gmail app password at <https://myaccount.google.com/apppasswords> (needs 2-Step Verification). Paste it into `secrets.json` as `smtp_password`, and set `email.username` and `email.from` in `config.json` to that same Gmail account.
-3. Register the nightly task: `powershell -ExecutionPolicy Bypass -File register_task.ps1`. Pass `-Time 22:45` for a different hour.
+2. Create a Gmail app password at <https://myaccount.google.com/apppasswords> (needs 2-Step Verification). Paste it into `config/secrets.json` as `smtp_password`, and set `email.username` and `email.from` in `config/config.json` to that same Gmail account.
+3. Register the nightly task: `powershell -ExecutionPolicy Bypass -File src\register_task.ps1`. Pass `-Time 22:45` for a different hour.
 
 The task runs only while you are logged in to Windows. If the PC was off at the scheduled time, the task runs as soon as it is available.
 
@@ -14,15 +24,17 @@ The task runs only while you are logged in to Windows. If the PC was off at the 
 
 | Command | What it does |
 | --- | --- |
-| `python losers_filter.py` | Normal run. Sends one email per trading day. |
-| `python losers_filter.py --dry-run` | Scans, prints the list and writes `preview.html`. Sends nothing. |
-| `python losers_filter.py --force` | Sends now, even if this session was already emailed or a market is open. |
+| `python src\losers_filter.py` | Normal run. Sends one email per trading day. |
+| `python src\losers_filter.py --dry-run` | Scans, prints the list and writes `history/preview.html`. Sends nothing. |
+| `python src\losers_filter.py --force` | Sends now, even if this session was already emailed or a market is open. |
 
 A second normal run on the same trading day stops with `was already emailed, nothing sent`. That is expected. Use `--force` to send again.
 
-Run history and errors are in `losers_filter.log`. If a scan fails, you get a failure email instead of the list.
+Run history and errors are in `history/losers_filter.log`. If a scan fails, you get a failure email instead of the list.
 
-## `config.json`
+Every match is also appended to `history/history.txt`, a CSV file with one line per stock and session: date, market, identity, price, drop, relative volume, market cap (millions, in the listing's currency), P/E, EV/EBITDA, margins, distance from the 52-week high and analyst target upside. A stock already recorded for that session is not added again. Dry runs, and `--force` runs while a market is still open, leave it untouched. Its prices are the reference for checking later how past matches did.
+
+## `config/config.json`
 
 Each entry in `markets` becomes one titled section of the email, in the order listed. Every `{ "min": ..., "max": ... }` pair is inclusive. Use `null` for no limit on that side. Unknown or misspelled keys stop the run with an error.
 
@@ -86,8 +98,8 @@ If one market had no trading session that day, its section says so and the other
 - Quality: `gross_margin`, `operating_margin`, `net_margin`, `ebitda_margin`, `roe`, `revenue_growth`, `debt_to_equity`, `free_cash_flow`
 - Other: `dividend_yield`, `short_pct_float`, `analyst_rating`, `target_price`, `target_upside`, `earnings_date`
 
-Prices and market caps are shown in each listing's own currency.
+Prices and market caps are shown in each listing's own currency. Symbols link to Finviz in a market whose exchanges are all US ones, and to Yahoo Finance elsewhere, since Finviz covers only US listings.
 
 ### `email`
 
-`smtp_host`, `smtp_port`, `security` (`"starttls"` or `"ssl"`), `username`, `from`, and `to` (a list of addresses). The password stays in `secrets.json`.
+`smtp_host`, `smtp_port`, `security` (`"starttls"` or `"ssl"`), `username`, `from`, and `to` (a list of addresses). The password stays in `config/secrets.json`.

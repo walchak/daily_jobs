@@ -2,10 +2,15 @@
 *.json
 .env
 
+
+
+
 # docs & outputs
 *.pdf
 *.md
 !README.md
+*.txt
+*.html
 
 # logs
 *.log

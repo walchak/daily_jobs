@@ -10,11 +10,12 @@ $ErrorActionPreference = "Stop"
 
 $python = (Get-Command python).Source
 $pythonw = Join-Path (Split-Path $python) "pythonw.exe"
+$root = Split-Path $PSScriptRoot  # the module folder, one level above src\
 $script = Join-Path $PSScriptRoot "losers_filter.py"
 
-$config = Join-Path $PSScriptRoot $ConfigFile
+$config = Join-Path $root "config\$ConfigFile"
 
-$action = New-ScheduledTaskAction -Execute $pythonw -Argument "`"$script`" --config `"$config`"" -WorkingDirectory $PSScriptRoot
+$action = New-ScheduledTaskAction -Execute $pythonw -Argument "`"$script`" --config `"$config`"" -WorkingDirectory $root
 $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday, Tuesday, Wednesday, Thursday, Friday -At $Time
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 1)
 

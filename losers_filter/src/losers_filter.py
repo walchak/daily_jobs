@@ -1,13 +1,14 @@
 """Nightly stock losers scanner for US and European markets.
 
 Screens the latest session's decliners on Yahoo Finance, applies the filters in
-config.json and emails every market's matches in one message. Setup and config
-reference: README.md.
+config/config.json and emails every market's matches in one message. Setup and
+config reference: README.md.
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import html
 import json
 import logging
@@ -17,7 +18,7 @@ import ssl
 import sys
 import time
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from email.message import EmailMessage
 from email.utils import formatdate, make_msgid
@@ -29,12 +30,15 @@ from urllib.parse import quote as url_quote
 import yfinance as yf
 from yfinance import EquityQuery
 
-BASE_DIR = Path(__file__).resolve().parent
-CONFIG_PATH = BASE_DIR / "config.json"
-SECRETS_PATH = BASE_DIR / "secrets.json"
-STATE_PATH = BASE_DIR / "state.json"
-LOG_PATH = BASE_DIR / "losers_filter.log"
-PREVIEW_PATH = BASE_DIR / "preview.html"
+BASE_DIR = Path(__file__).resolve().parent.parent  # this file sits in src/
+CONFIG_DIR = BASE_DIR / "config"
+HISTORY_DIR = BASE_DIR / "history"
+CONFIG_PATH = CONFIG_DIR / "config.json"
+SECRETS_PATH = CONFIG_DIR / "secrets.json"
+STATE_PATH = HISTORY_DIR / "state.json"
+LOG_PATH = HISTORY_DIR / "losers_filter.log"
+PREVIEW_PATH = HISTORY_DIR / "preview.html"
+HISTORY_PATH = HISTORY_DIR / "history.txt"
 
 SCREENER_PAGE_SIZE = 250
 SCREENER_MIN_AVG_VOLUME = 100  # shares a day, keeps out the certificates and dead lines Yahoo lists as stocks
@@ -636,6 +640,17 @@ def sort_rows(rows: list[dict], report: dict) -> list[dict]:
 
 # --- Report rendering --------------------------------------------------------
 
+# Plain look, shared with volume_scanner: white page, Times New Roman, a rule
+# under each section title and thin gray lines between rows.
+FONT = "'Times New Roman',Times,serif"
+TEXT, SECONDARY, TERTIARY = "#1d1d1f", "#6e6e73", "#86868b"
+BLUE, RED = "#0071e3", "#d70015"
+HAIRLINE = "#e3e3e3"
+CELL = f"padding:10px 12px;border-top:1px solid {HAIRLINE};font-size:14px;color:{TEXT};"
+NUM = "text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;"
+# Finviz covers only US listings, so other markets link to Yahoo.
+FINVIZ_EXCHANGES = {"NMS", "NGM", "NCM", "NYQ", "ASE"}
+
 
 @dataclass
 class Section:
@@ -648,6 +663,9 @@ class Section:
     notes: list[str]
     matches: int = 0
     scanned: int = 0
+    session: date | None = None
+    all_rows: list[dict] = field(default_factory=list)  # every match, rows holds only those shown
+    finviz: bool = False  # link symbols to Finviz instead of Yahoo
 
 
 def describe_bounds(label: str, bounds: dict, unit: str = "") -> str | None:
@@ -696,57 +714,98 @@ def cell_text(name: str, row: dict) -> str:
     return column.fmt(row[name])
 
 
-def html_cell(name: str, row: dict) -> str:
+def quote_url(symbol: str, finviz: bool) -> str:
+    if finviz:
+        return "https://finviz.com/quote.ashx?t=" + url_quote(symbol)
+    return "https://finance.yahoo.com/quote/" + url_quote(symbol)
+
+
+def html_cell(name: str, row: dict, section: Section) -> str:
     column, value = COLUMNS[name], row[name]
     text = html.escape(cell_text(name, row))
+    style = CELL + (NUM if column.numeric else "")
     if name == "symbol" and value:
-        url = "https://finance.yahoo.com/quote/" + url_quote(value)
-        text = f'<a href="{url}" style="color:#1a56db;text-decoration:none"><b>{text}</b></a>'
-    style = f"padding:6px 10px;border-bottom:1px solid #e5e7eb;text-align:{'right' if column.numeric else 'left'}"
-    if column.numeric and value is not None and value < 0:
-        style += ";color:#c0392b"
+        text = (
+            f'<a href="{quote_url(value, section.finviz)}" style="color:{BLUE};text-decoration:none;'
+            f'font-weight:600;">{text}</a>'
+        )
+        if "name" in section.columns:  # the name sits under the symbol rather than in its own column
+            text += f'<div style="font-size:12px;margin-top:2px;color:{SECONDARY};">{html.escape(cell_text("name", row))}</div>'
+            style += "min-width:170px;"
+    elif column.numeric and value is not None and value < 0:
+        style += f"color:{RED};"
+    if name == "change_pct":
+        style += "font-weight:600;"
     return f'<td style="{style}">{text}</td>'
 
 
-def section_html(section: Section, report: dict) -> list[str]:
-    parts = [
-        f'<h2 style="margin:0 0 4px;font-size:20px">{html.escape(section.title)}</h2>',
-        f'<p style="margin:0 0 16px;color:#6b7280">{html.escape(section.intro)}</p>',
-    ]
+def section_html(section: Section, report: dict) -> str:
+    columns = [name for name in section.columns if not (name == "name" and "symbol" in section.columns)]
+    title = (
+        f'<div style="padding:0 12px 8px;border-bottom:2px solid {TEXT};"><div style="font-size:19px;font-weight:700;color:{TEXT};">'
+        f"{html.escape(section.title)}</div>"
+        f'<div style="font-size:14px;color:{SECONDARY};margin-top:3px;">{html.escape(section.intro)}</div></div>'
+    )
+    parts = [title]
     if section.rows:
         header = "".join(
-            f'<th style="padding:6px 10px;border-bottom:2px solid #9ca3af;white-space:nowrap;'
-            f'text-align:{"right" if COLUMNS[name].numeric else "left"}">{html.escape(COLUMNS[name].label)}</th>'
-            for name in section.columns
+            f'<th style="padding:10px 12px 8px;font-size:13px;font-weight:400;color:{TERTIARY};white-space:nowrap;'
+            f'text-align:{"right" if COLUMNS[name].numeric else "left"};">'
+            f'{html.escape("Company" if name == "symbol" and "name" in section.columns else COLUMNS[name].label)}</th>'
+            for name in columns
         )
         body = "".join(
-            "<tr>" + "".join(html_cell(name, row) for name in section.columns) + "</tr>" for row in section.rows
+            "<tr>" + "".join(html_cell(name, row, section) for name in columns) + "</tr>" for row in section.rows
         )
-        parts.append(f'<table style="border-collapse:collapse;font-size:13px"><tr>{header}</tr>{body}</table>')
+        parts.append(
+            f'<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-family:{FONT};">'
+            f"<tr>{header}</tr>{body}</table></div>"
+        )
     if report["include_business_summary"] and section.rows:
-        parts.append('<h3 style="margin:24px 0 8px;font-size:16px">What they do</h3>')
+        parts.append(
+            f'<div style="padding:18px 12px 4px;border-top:1px solid {HAIRLINE};font-size:16px;font-weight:700;color:{TEXT};">'
+            "What they do</div>"
+        )
         parts += [
-            f'<p style="margin:0 0 10px"><b>{html.escape(fmt_text(row["symbol"]))}</b>: '
-            f"{html.escape(summary_text(row))}</p>"
+            f'<p style="margin:0;padding:6px 12px;font-size:14px;line-height:1.5;color:{SECONDARY};">'
+            f'<b style="color:{TEXT};">{html.escape(fmt_text(row["symbol"]))}</b> {html.escape(summary_text(row))}</p>'
             for row in section.rows
         ]
-    parts += [
-        f'<p style="margin:16px 0 0;font-size:12px;color:#6b7280">{html.escape(note)}</p>' for note in section.notes
-    ]
-    return parts
+    if section.notes:
+        parts.append(
+            f'<div style="padding:12px 12px 6px;{"border-top:1px solid " + HAIRLINE + ";" if section.rows else ""}">'
+            + "".join(
+                f'<div style="font-size:12px;line-height:1.5;color:{TERTIARY};margin-bottom:4px;">{html.escape(note)}</div>'
+                for note in section.notes
+            )
+            + "</div>"
+        )
+    return f'<div style="margin-bottom:32px;">{"".join(parts)}</div>'
 
 
-def render_html(heading: str, sections: list[Section], report: dict) -> str:
-    parts = [
-        '<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#1f2937">',
-        f'<h1 style="margin:0 0 20px;font-size:22px">{html.escape(heading)}</h1>',
-    ]
-    for index, section in enumerate(sections):
-        if index:
-            parts.append('<hr style="border:0;border-top:2px solid #9ca3af;margin:32px 0 24px">')
-        parts += section_html(section, report)
-    parts.append("</div>")
-    return "".join(parts)
+def render_html(date_label: str, sections: list[Section], report: dict) -> str:
+    matches = sum(section.matches for section in sections)
+    header = (
+        '<div style="padding:0 12px 24px;">'
+        f'<div style="font-size:14px;color:{TERTIARY};letter-spacing:0.04em;">{html.escape(date_label)}</div>'
+        f'<div style="font-size:32px;font-weight:700;color:{TEXT};margin-top:2px;">Stock losers</div>'
+        f'<div style="font-size:15px;color:{SECONDARY};margin-top:6px;">'
+        f'{matches} match{"" if matches == 1 else "es"} across {len(sections)} market{"" if len(sections) == 1 else "s"}.</div>'
+        "</div>"
+    )
+    footer = (
+        f'<div style="padding:0 12px;font-size:12px;line-height:1.6;color:{TERTIARY};">'
+        "Data from Yahoo Finance. US symbols open on Finviz, the others on Yahoo Finance. Not investment advice.</div>"
+    )
+    sections_html = "".join(section_html(section, report) for section in sections)
+    # White page as a full-width table, since some clients drop body styles.
+    return (
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#ffffff" '
+        f'style="background-color:#ffffff;font-family:{FONT};">'
+        '<tr><td style="padding:28px 14px;">'
+        f'<div style="max-width:1080px;margin:0 auto;">{header}{sections_html}{footer}</div>'
+        "</td></tr></table>"
+    )
 
 
 def section_text(section: Section, report: dict) -> list[str]:
@@ -808,11 +867,72 @@ def send_email(config: dict, password: str, subject: str, text: str, html_body: 
     log.info("Email sent to %s: %s", message["To"], subject)
 
 
+# history.txt columns after Date and Market: (header, row key).
+HISTORY_COLUMNS = (
+    ("Symbol", "symbol"),
+    ("Name", "name"),
+    ("Exchange", "exchange"),
+    ("Sector", "sector"),
+    ("Industry", "industry"),
+    ("Country", "country"),
+    ("Currency", "currency"),
+    ("Price", "price"),
+    ("ChangePct", "change_pct"),
+    ("RelVolume", "relative_volume"),
+    ("MarketCapMillions", "market_cap"),
+    ("PE", "pe"),
+    ("EvEbitda", "ev_ebitda"),
+    ("GrossMarginPct", "gross_margin"),
+    ("OperatingMarginPct", "operating_margin"),
+    ("NetMarginPct", "net_margin"),
+    ("FromHigh52wPct", "from_52w_high"),
+    ("TargetUpsidePct", "target_upside"),
+)
+HISTORY_FIELDS = ["Date", "Market", *(header for header, _ in HISTORY_COLUMNS)]
+
+
+def history_value(key: str, row: dict) -> Any:
+    value = row[key]
+    if value is None:
+        return ""
+    if key == "market_cap":  # in the listing's currency, see Currency
+        return round(value / 1e6)
+    return round(value, 2) if isinstance(value, float) else value
+
+
+def append_history(sections: list[Section], path: Path = HISTORY_PATH) -> int:
+    """Append one line per match to history.txt and return how many were added.
+
+    A symbol already recorded for that market and session is skipped, so a
+    --force re-run adds nothing twice. Price is the session's close, the
+    reference for judging later how each match did.
+    """
+    if not path.exists() or path.stat().st_size == 0:  # created even with no matches, so it is always there
+        with open(path, "w", newline="", encoding="utf-8") as f:
+            csv.DictWriter(f, fieldnames=HISTORY_FIELDS).writeheader()
+    with open(path, newline="", encoding="utf-8") as f:
+        seen = {(r["Date"], r["Market"], r["Symbol"]) for r in csv.DictReader(f)}
+
+    lines = []
+    for section in sections:
+        for row in section.all_rows:
+            key = (section.session.isoformat(), section.title, row["symbol"])
+            if key in seen:
+                continue
+            seen.add(key)
+            line = {header: history_value(name, row) for header, name in HISTORY_COLUMNS}
+            lines.append({"Date": key[0], "Market": section.title, **line})
+    if lines:
+        with open(path, "a", newline="", encoding="utf-8") as f:
+            csv.DictWriter(f, fieldnames=HISTORY_FIELDS).writerows(lines)
+    return len(lines)
+
+
 def state_path_for(config_path: Path) -> Path:
     """Each config remembers its own last emailed session."""
     if config_path.resolve() == CONFIG_PATH:
         return STATE_PATH
-    return BASE_DIR / f"state_{config_path.stem}.json"
+    return HISTORY_DIR / f"state_{config_path.stem}.json"
 
 
 def last_sent_session(state_path: Path) -> str | None:
@@ -839,7 +959,10 @@ def scan_market(market: dict, report: dict, session: date) -> Section:
     else:
         intro = f"None of the {scanned} decliners passed your filters."
     notes = report_notes(market, report, len(matches), len(shown), skipped)
-    return Section(market["title"], intro, market["columns"], shown, notes, len(matches), scanned)
+    finviz = set(market["universe"]["exchanges"]) <= FINVIZ_EXCHANGES
+    return Section(
+        market["title"], intro, market["columns"], shown, notes, len(matches), scanned, session, ordered, finviz
+    )
 
 
 def closed_market_section(market: dict, session: date, latest: date) -> Section:
@@ -864,6 +987,9 @@ def scan(config: dict, password: str | None, dry_run: bool, force: bool, state_p
         scan_market(market, report, session) if session == latest else closed_market_section(market, session, latest)
         for market, (session, _) in zip(markets, statuses)
     ]
+    if not dry_run and not any(is_open for _, is_open in statuses):  # a --force run mid-session has partial moves
+        added = append_history(sections)
+        log.info("Added %d line(s) to %s", added, HISTORY_PATH.name)
 
     matches = sum(section.matches for section in sections)
     if not matches and not report["send_when_empty"] and not dry_run:
@@ -878,10 +1004,10 @@ def scan(config: dict, password: str | None, dry_run: bool, force: bool, state_p
     )
     heading = f"Stock losers, {date_label}"
     text_body = render_text(heading, sections, report)
-    html_body = render_html(heading, sections, report)
+    html_body = render_html(date_label, sections, report)
 
     if dry_run:
-        PREVIEW_PATH.write_text(html_body, encoding="utf-8")
+        PREVIEW_PATH.write_text(f'<!doctype html><meta charset="utf-8"><body style="margin:0">{html_body}', encoding="utf-8")
         log.info("Dry run, no email sent. Subject: %s. Preview: %s", subject, PREVIEW_PATH)
         if sys.stdout is not None:
             print(text_body)
@@ -893,6 +1019,7 @@ def scan(config: dict, password: str | None, dry_run: bool, force: bool, state_p
 
 
 def setup_logging() -> None:
+    HISTORY_DIR.mkdir(exist_ok=True)
     handlers: list[logging.Handler] = [
         RotatingFileHandler(LOG_PATH, maxBytes=1_000_000, backupCount=2, encoding="utf-8")
     ]
